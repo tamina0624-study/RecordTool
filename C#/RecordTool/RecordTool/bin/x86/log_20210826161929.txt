@@ -1,0 +1,2331 @@
+----------ffmpeg version 4.3.1---------- Copyright (c) 2000-2020 the FFmpeg developers----------
+----------  built with gcc 10.2.0 (Rev5, Built by MSYS2 project)
+----------  configuration: --prefix=./ --enable-shared --extra-libs=-static --extra-cflags=--static --enable-gpl --cpu=i686 --enable-static --enable-zlib --arch=x86 --enable-libx264 --enable-libmp3lame
+----------  libavutil      56. 51.100 / 56. 51.100
+----------  libavcodec     58. 91.100 / 58. 91.100
+----------  libavformat    58. 45.100 / 58. 45.100
+----------  libavdevice    58. 10.100 / 58. 10.100
+----------  libavfilter     7. 85.100 /  7. 85.100
+----------  libswscale      5.  7.100 /  5.  7.100
+----------  libswresample   3.  7.100 /  3.  7.100
+----------  libpostproc    55.  7.100 / 55.  7.100
+----------optindex=1.
+----------argc=14.
+----------secondMainFlg=1.
+----------Splitting the commandline.
+----------optindex=1.
+----------argc=14.
+----------Reading option '-i' ...
+---------- matched as input url with argument 'Output\20210826_161915\movie.mp4'.
+----------Reading option '-i' ...
+---------- matched as input url with argument 'Output\20210826_161915\tmp_audio.mp3'.
+----------Reading option '-c:v' ...
+---------- matched as option 'c' (codec name) with argument 'copy'.
+----------Reading option '-c:a' ...
+---------- matched as option 'c' (codec name) with argument 'copy'.
+----------Reading option '-map' ...
+---------- matched as option 'map' (set input stream mapping) with argument '0:v:0'.
+----------Reading option '-map' ...
+---------- matched as option 'map' (set input stream mapping) with argument '1:a:0'.
+----------Reading option 'Output\20210826_161915\Output.mp4' ...
+---------- matched as output url.
+----------Finished splitting the commandline.
+----------Parsing a group of options: global .
+----------Successfully parsed a group of options.
+----------Parsing a group of options: input url Output\20210826_161915\movie.mp4.
+----------Successfully parsed a group of options.
+----------Opening an input file: Output\20210826_161915\movie.mp4.
+-----------open_input_file Came1
+-----------open_input_file Came2
+-----------open_input_file Came3
+-----------open_input_file Came4
+-----------open_input_file Came5
+-----------open_input_file Came6
+------------avformat_open_input Came1
+------------avformat_open_input Came2
+------------avformat_open_input Came3
+------------avformat_open_input Came4
+-------------init_input Came1
+-------------init_input Came2
+--------------av_probe_input_format2 Came1
+--------------av_probe_input_format2 Came1-2
+-------------init_input Came2-2
+--------------io_open_default Came1
+--------------Opening 'Output\20210826_161915\movie.mp4' for reading
+---------------ffio_open_whitelist Came1@filename=Output\20210826_161915\movie.mp4 whitelist=s% blacklist=(null) 
+---------------Setting default whitelist 'file,crypto,data'
+---------------ffio_open_whitelist Came2
+----------------ffio_fdopen Came1
+----------------ffio_fdopen Came1-1 buffer_size=32768 
+----------------ffio_fdopen Came1-2 buffer=393648960 
+----------------ffio_fdopen Came2
+----------------ffio_fdopen Came3 (*s)->buf_ptr=393648960 
+----------------ffio_fdopen Came4
+---------------ffio_open_whitelist Came3
+--------------io_open_default Came2 (*pb)->buf_ptr=393648960 
+--------------io_open_default Came3  
+-------------init_input Came3 s->pb->buf_ptr=393648960 
+--------------av_probe_input_buffer2 Came1
+--------------av_probe_input_buffer2 Came2
+--------------av_probe_input_buffer2 Came3
+---------------avio_read Came1 size=2048 
+---------------avio_read Came2 size=2048
+---------------avio_read Came2-1 len=0
+---------------avio_read Came2-1-1 s->direct=0 s->buffer_size=32768 !s->update_checksum=1 
+----------------file_read Came1 size=32768 
+----------------file_read Came1 result=32768 
+---------------avio_read Came2 size=2048
+---------------avio_read Came2-1 len=2048
+---------------avio_read Came3 size1 - size=2048 
+---------------av_probe_input_format2 Came1
+---------------Probing mov,mp4,m4a,3gp,3g2,mj2 score:100 size:2048
+----------------mp3_read_probe Came1
+----------------Probing mp3 score:1 size:2048
+----------------av_probe_input_format2 Came1-1
+---------------Format mov,mp4,m4a,3gp,3g2,mj2 probed with size=2048 and score=100
+---------------av_probe_input_buffer2 Came4
+--------------init_input Came4
+-------------avformat_open_input Came4-1 s->pb->buf_ptr=393532608 
+-------------avformat_open_input Came4-3
+-------------avformat_open_input Came5
+-------------avformat_open_input Came6
+--------------id3v2_read_internal Came1
+--------------id3v2_read_internal Came2
+--------------id3v2_read_internal Came2-1
+--------------id3v2_read_internal Came2-2
+---------------ffio_ensure_seekback Came1
+---------------ffio_ensure_seekback Came2
+---------------ffio_ensure_seekback Came2-1
+---------------avio_read Came1 size=10 
+---------------avio_read Came2 size=10
+---------------avio_read Came2-1 len=10
+---------------avio_read Came3 size1 - size=10 
+--------------id3v2_read_internal Came2-3
+--------------id3v2_read_internal Came2-5
+--------------id3v2_read_internal Came3
+--------------id3v2_read_internal Came4
+-------------avformat_open_input Came6-1
+-------------avformat_open_input Came6-1-1
+-------------type:'ftyp' parent:'root' sz: 32 8 298751
+--------------avio_read Came1 size=4 
+--------------avio_read Came2 size=4
+--------------avio_read Came2-1 len=4
+--------------avio_read Came3 size1 - size=4 
+-------------ISO: File Type Major Brand: isom
+--------------avio_read Came1 size=16 
+--------------avio_read Came2 size=16
+--------------avio_read Came2-1 len=16
+--------------avio_read Came3 size1 - size=16 
+-------------type:'free' parent:'root' sz: 8 40 298751
+-------------type:'mdat' parent:'root' sz: 296702 48 298751
+--------------file_read Came1 size=32768 
+--------------file_read Came1 result=2009 
+-------------type:'moov' parent:'root' sz: 2009 296750 298751
+-------------type:'mvhd' parent:'moov' sz: 108 8 2001
+-------------time scale = 1000
+-------------type:'trak' parent:'moov' sz: 1306 116 2001
+-------------type:'tkhd' parent:'trak' sz: 92 8 1298
+-------------type:'edts' parent:'trak' sz: 36 100 1298
+-------------type:'elst' parent:'edts' sz: 28 8 28
+-------------track[0].edit_count = 1
+-------------duration=2000 time=1024 rate=1.000000
+-------------type:'mdia' parent:'trak' sz: 1170 136 1298
+-------------type:'mdhd' parent:'mdia' sz: 32 8 1162
+-------------type:'hdlr' parent:'mdia' sz: 45 40 1162
+-------------ctype=[0][0][0][0]
+-------------stype=vide
+--------------avio_read Came1 size=13 
+--------------avio_read Came2 size=13
+--------------avio_read Came2-1 len=13
+--------------avio_read Came3 size1 - size=13 
+-------------type:'minf' parent:'mdia' sz: 1085 85 1162
+-------------type:'vmhd' parent:'minf' sz: 20 8 1077
+-------------type:'dinf' parent:'minf' sz: 36 28 1077
+-------------type:'dref' parent:'dinf' sz: 28 8 28
+-------------Unknown dref type 0x206c7275 size 12
+-------------type:'stbl' parent:'minf' sz: 1021 64 1077
+-------------type:'stsd' parent:'stbl' sz: 157 8 1013
+-------------size=141 4CC=avc1 codec_type=0
+-------------type:'avcC' parent:'stsd' sz: 55 8 55
+--------------avio_read Came1 size=47 
+--------------avio_read Came2 size=47
+--------------avio_read Came2-1 len=47
+--------------avio_read Came3 size1 - size=47 
+-------------type:'stts' parent:'stbl' sz: 24 165 1013
+-------------track[0].stts.entries = 1
+-------------sample_count=60, sample_duration=512
+-------------type:'stss' parent:'stbl' sz: 20 189 1013
+-------------keyframe_count = 1
+-------------type:'ctts' parent:'stbl' sz: 488 209 1013
+-------------track[0].ctts.entries = 59
+-------------count=1, duration=1024
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2560
+-------------count=1, duration=1024
+-------------count=1, duration=0
+-------------count=1, duration=512
+-------------count=1, duration=2048
+-------------count=2, duration=512
+-------------dts shift 0
+-------------type:'stsc' parent:'stbl' sz: 40 697 1013
+-------------track[0].stsc.entries = 2
+-------------type:'stsz' parent:'stbl' sz: 260 737 1013
+-------------sample_size = 0 sample_count = 60
+--------------avio_read Came1 size=240 
+--------------avio_read Came2 size=240
+--------------avio_read Came2-1 len=240
+--------------avio_read Came3 size1 - size=240 
+-------------type:'stco' parent:'stbl' sz: 24 997 1013
+-------------AVIndex stream 0, sample 0, offset 30, dts 0, size 226593, distance 0, keyframe 1
+-------------AVIndex stream 0, sample 1, offset 37551, dts 512, size 6048, distance 1, keyframe 0
+-------------AVIndex stream 0, sample 2, offset 38cf1, dts 1024, size 374, distance 2, keyframe 0
+-------------AVIndex stream 0, sample 3, offset 38e67, dts 1536, size 470, distance 3, keyframe 0
+-------------AVIndex stream 0, sample 4, offset 3903d, dts 2048, size 178, distance 4, keyframe 0
+-------------AVIndex stream 0, sample 5, offset 390ef, dts 2560, size 560, distance 5, keyframe 0
+-------------AVIndex stream 0, sample 6, offset 3931f, dts 3072, size 188, distance 6, keyframe 0
+-------------AVIndex stream 0, sample 7, offset 393db, dts 3584, size 157, distance 7, keyframe 0
+-------------AVIndex stream 0, sample 8, offset 39478, dts 4096, size 137, distance 8, keyframe 0
+-------------AVIndex stream 0, sample 9, offset 396a2, dts 4608, size 231, distance 9, keyframe 0
+-------------AVIndex stream 0, sample 10, offset 39789, dts 5120, size 145, distance 10, keyframe 0
+-------------AVIndex stream 0, sample 11, offset 3981a, dts 5632, size 113, distance 11, keyframe 0
+-------------AVIndex stream 0, sample 12, offset 3988b, dts 6144, size 105, distance 12, keyframe 0
+-------------AVIndex stream 0, sample 13, offset 398f4, dts 6656, size 183, distance 13, keyframe 0
+-------------AVIndex stream 0, sample 14, offset 399ab, dts 7168, size 121, distance 14, keyframe 0
+-------------AVIndex stream 0, sample 15, offset 39a24, dts 7680, size 107, distance 15, keyframe 0
+-------------AVIndex stream 0, sample 16, offset 39a8f, dts 8192, size 102, distance 16, keyframe 0
+-------------AVIndex stream 0, sample 17, offset 39af5, dts 8704, size 142, distance 17, keyframe 0
+-------------AVIndex stream 0, sample 18, offset 39b83, dts 9216, size 117, distance 18, keyframe 0
+-------------AVIndex stream 0, sample 19, offset 39bf8, dts 9728, size 97, distance 19, keyframe 0
+-------------AVIndex stream 0, sample 20, offset 39c59, dts 10240, size 95, distance 20, keyframe 0
+-------------AVIndex stream 0, sample 21, offset 39cb8, dts 10752, size 140, distance 21, keyframe 0
+-------------AVIndex stream 0, sample 22, offset 39d44, dts 11264, size 111, distance 22, keyframe 0
+-------------AVIndex stream 0, sample 23, offset 39db3, dts 11776, size 96, distance 23, keyframe 0
+-------------AVIndex stream 0, sample 24, offset 39e13, dts 12288, size 95, distance 24, keyframe 0
+-------------AVIndex stream 0, sample 25, offset 39e72, dts 12800, size 150, distance 25, keyframe 0
+-------------AVIndex stream 0, sample 26, offset 39f08, dts 13312, size 113, distance 26, keyframe 0
+-------------AVIndex stream 0, sample 27, offset 39f79, dts 13824, size 97, distance 27, keyframe 0
+-------------AVIndex stream 0, sample 28, offset 39fda, dts 14336, size 95, distance 28, keyframe 0
+-------------AVIndex stream 0, sample 29, offset 3a039, dts 14848, size 112, distance 29, keyframe 0
+-------------AVIndex stream 0, sample 30, offset 3a0a9, dts 15360, size 118, distance 30, keyframe 0
+-------------AVIndex stream 0, sample 31, offset 3a11f, dts 15872, size 97, distance 31, keyframe 0
+-------------AVIndex stream 0, sample 32, offset 3a180, dts 16384, size 99, distance 32, keyframe 0
+-------------AVIndex stream 0, sample 33, offset 3a1e3, dts 16896, size 116, distance 33, keyframe 0
+-------------AVIndex stream 0, sample 34, offset 3a257, dts 17408, size 109, distance 34, keyframe 0
+-------------AVIndex stream 0, sample 35, offset 3a2c4, dts 17920, size 97, distance 35, keyframe 0
+-------------AVIndex stream 0, sample 36, offset 3a325, dts 18432, size 95, distance 36, keyframe 0
+-------------AVIndex stream 0, sample 37, offset 3a384, dts 18944, size 17954, distance 37, keyframe 0
+-------------AVIndex stream 0, sample 38, offset 3e9a6, dts 19456, size 180, distance 38, keyframe 0
+-------------AVIndex stream 0, sample 39, offset 3ea5a, dts 19968, size 106, distance 39, keyframe 0
+-------------AVIndex stream 0, sample 40, offset 3eac4, dts 20480, size 187, distance 40, keyframe 0
+-------------AVIndex stream 0, sample 41, offset 3eb7f, dts 20992, size 8636, distance 41, keyframe 0
+-------------AVIndex stream 0, sample 42, offset 40d3b, dts 21504, size 241, distance 42, keyframe 0
+-------------AVIndex stream 0, sample 43, offset 40e2c, dts 22016, size 140, distance 43, keyframe 0
+-------------AVIndex stream 0, sample 44, offset 40eb8, dts 22528, size 155, distance 44, keyframe 0
+-------------AVIndex stream 0, sample 45, offset 40f53, dts 23040, size 231, distance 45, keyframe 0
+-------------AVIndex stream 0, sample 46, offset 4103a, dts 23552, size 162, distance 46, keyframe 0
+-------------AVIndex stream 0, sample 47, offset 410dc, dts 24064, size 131, distance 47, keyframe 0
+-------------AVIndex stream 0, sample 48, offset 4115f, dts 24576, size 119, distance 48, keyframe 0
+-------------AVIndex stream 0, sample 49, offset 411d6, dts 25088, size 15760, distance 49, keyframe 0
+-------------AVIndex stream 0, sample 50, offset 44f66, dts 25600, size 182, distance 50, keyframe 0
+-------------AVIndex stream 0, sample 51, offset 4501c, dts 26112, size 111, distance 51, keyframe 0
+-------------AVIndex stream 0, sample 52, offset 4508b, dts 26624, size 170, distance 52, keyframe 0
+-------------AVIndex stream 0, sample 53, offset 45135, dts 27136, size 783, distance 53, keyframe 0
+-------------AVIndex stream 0, sample 54, offset 45444, dts 27648, size 171, distance 54, keyframe 0
+-------------AVIndex stream 0, sample 55, offset 454ef, dts 28160, size 134, distance 55, keyframe 0
+-------------AVIndex stream 0, sample 56, offset 45575, dts 28672, size 129, distance 56, keyframe 0
+-------------AVIndex stream 0, sample 57, offset 455f6, dts 29184, size 12277, distance 57, keyframe 0
+-------------AVIndex stream 0, sample 58, offset 485eb, dts 29696, size 170, distance 58, keyframe 0
+-------------AVIndex stream 0, sample 59, offset 48695, dts 30208, size 145, distance 59, keyframe 0
+-------------Processing st: 0, edit list 0 - media time: 1024, duration: 30720
+-------------stts: 0 ctts: 1024, ctts_index: 0, ctts_count: 60
+-------------stts: 512 ctts: 2560, ctts_index: 1, ctts_count: 60
+-------------stts: 1024 ctts: 1024, ctts_index: 2, ctts_count: 60
+-------------stts: 1536 ctts: 0, ctts_index: 3, ctts_count: 60
+-------------stts: 2048 ctts: 512, ctts_index: 4, ctts_count: 60
+-------------stts: 2560 ctts: 2560, ctts_index: 5, ctts_count: 60
+-------------stts: 3072 ctts: 1024, ctts_index: 6, ctts_count: 60
+-------------stts: 3584 ctts: 0, ctts_index: 7, ctts_count: 60
+-------------stts: 4096 ctts: 512, ctts_index: 8, ctts_count: 60
+-------------stts: 4608 ctts: 2560, ctts_index: 9, ctts_count: 60
+-------------stts: 5120 ctts: 1024, ctts_index: 10, ctts_count: 60
+-------------stts: 5632 ctts: 0, ctts_index: 11, ctts_count: 60
+-------------stts: 6144 ctts: 512, ctts_index: 12, ctts_count: 60
+-------------stts: 6656 ctts: 2560, ctts_index: 13, ctts_count: 60
+-------------stts: 7168 ctts: 1024, ctts_index: 14, ctts_count: 60
+-------------stts: 7680 ctts: 0, ctts_index: 15, ctts_count: 60
+-------------stts: 8192 ctts: 512, ctts_index: 16, ctts_count: 60
+-------------stts: 8704 ctts: 2560, ctts_index: 17, ctts_count: 60
+-------------stts: 9216 ctts: 1024, ctts_index: 18, ctts_count: 60
+-------------stts: 9728 ctts: 0, ctts_index: 19, ctts_count: 60
+-------------stts: 10240 ctts: 512, ctts_index: 20, ctts_count: 60
+-------------stts: 10752 ctts: 2560, ctts_index: 21, ctts_count: 60
+-------------stts: 11264 ctts: 1024, ctts_index: 22, ctts_count: 60
+-------------stts: 11776 ctts: 0, ctts_index: 23, ctts_count: 60
+-------------stts: 12288 ctts: 512, ctts_index: 24, ctts_count: 60
+-------------stts: 12800 ctts: 2560, ctts_index: 25, ctts_count: 60
+-------------stts: 13312 ctts: 1024, ctts_index: 26, ctts_count: 60
+-------------stts: 13824 ctts: 0, ctts_index: 27, ctts_count: 60
+-------------stts: 14336 ctts: 512, ctts_index: 28, ctts_count: 60
+-------------stts: 14848 ctts: 2560, ctts_index: 29, ctts_count: 60
+-------------stts: 15360 ctts: 1024, ctts_index: 30, ctts_count: 60
+-------------stts: 15872 ctts: 0, ctts_index: 31, ctts_count: 60
+-------------stts: 16384 ctts: 512, ctts_index: 32, ctts_count: 60
+-------------stts: 16896 ctts: 2560, ctts_index: 33, ctts_count: 60
+-------------stts: 17408 ctts: 1024, ctts_index: 34, ctts_count: 60
+-------------stts: 17920 ctts: 0, ctts_index: 35, ctts_count: 60
+-------------stts: 18432 ctts: 512, ctts_index: 36, ctts_count: 60
+-------------stts: 18944 ctts: 2560, ctts_index: 37, ctts_count: 60
+-------------stts: 19456 ctts: 1024, ctts_index: 38, ctts_count: 60
+-------------stts: 19968 ctts: 0, ctts_index: 39, ctts_count: 60
+-------------stts: 20480 ctts: 512, ctts_index: 40, ctts_count: 60
+-------------stts: 20992 ctts: 2560, ctts_index: 41, ctts_count: 60
+-------------stts: 21504 ctts: 1024, ctts_index: 42, ctts_count: 60
+-------------stts: 22016 ctts: 0, ctts_index: 43, ctts_count: 60
+-------------stts: 22528 ctts: 512, ctts_index: 44, ctts_count: 60
+-------------stts: 23040 ctts: 2560, ctts_index: 45, ctts_count: 60
+-------------stts: 23552 ctts: 1024, ctts_index: 46, ctts_count: 60
+-------------stts: 24064 ctts: 0, ctts_index: 47, ctts_count: 60
+-------------stts: 24576 ctts: 512, ctts_index: 48, ctts_count: 60
+-------------stts: 25088 ctts: 2560, ctts_index: 49, ctts_count: 60
+-------------stts: 25600 ctts: 1024, ctts_index: 50, ctts_count: 60
+-------------stts: 26112 ctts: 0, ctts_index: 51, ctts_count: 60
+-------------stts: 26624 ctts: 512, ctts_index: 52, ctts_count: 60
+-------------stts: 27136 ctts: 2560, ctts_index: 53, ctts_count: 60
+-------------stts: 27648 ctts: 1024, ctts_index: 54, ctts_count: 60
+-------------stts: 28160 ctts: 0, ctts_index: 55, ctts_count: 60
+-------------stts: 28672 ctts: 512, ctts_index: 56, ctts_count: 60
+-------------stts: 29184 ctts: 2048, ctts_index: 57, ctts_count: 60
+-------------stts: 29696 ctts: 512, ctts_index: 58, ctts_count: 60
+-------------stts: 30208 ctts: 512, ctts_index: 59, ctts_count: 60
+-------------Offset DTS by 1024 to make first pts zero.
+-------------Setting codecpar->delay to 2 for stream st: 0
+-------------type:'trak' parent:'moov' sz: 489 1422 2001
+-------------type:'tkhd' parent:'trak' sz: 92 8 481
+-------------type:'edts' parent:'trak' sz: 48 100 481
+-------------type:'elst' parent:'edts' sz: 40 8 40
+-------------track[1].edit_count = 2
+-------------duration=221 time=-1 rate=1.000000
+-------------duration=27 time=0 rate=1.000000
+-------------type:'mdia' parent:'trak' sz: 341 148 481
+-------------type:'mdhd' parent:'mdia' sz: 32 8 333
+-------------type:'hdlr' parent:'mdia' sz: 45 40 333
+-------------ctype=[0][0][0][0]
+-------------stype=soun
+--------------avio_read Came1 size=13 
+--------------avio_read Came2 size=13
+--------------avio_read Came2-1 len=13
+--------------avio_read Came3 size1 - size=13 
+-------------type:'minf' parent:'mdia' sz: 256 85 333
+-------------type:'smhd' parent:'minf' sz: 16 8 248
+-------------type:'dinf' parent:'minf' sz: 36 24 248
+-------------type:'dref' parent:'dinf' sz: 28 8 28
+-------------Unknown dref type 0x206c7275 size 12
+-------------type:'stbl' parent:'minf' sz: 196 60 248
+-------------type:'stsd' parent:'stbl' sz: 96 8 188
+-------------size=80 4CC=mp4a codec_type=1
+-------------audio channels 2
+-------------version =0, isom =1
+-------------type:'esds' parent:'stsd' sz: 44 8 44
+-------------MPEG-4 description: tag=0x03 len=27
+-------------MPEG-4 description: tag=0x04 len=13
+-------------esds object type id 0x6b
+-------------MPEG-4 description: tag=0x06 len=1
+-------------type:'stts' parent:'stbl' sz: 24 104 188
+-------------track[1].stts.entries = 1
+-------------sample_count=1, sample_duration=1152
+-------------type:'stsc' parent:'stbl' sz: 28 128 188
+-------------track[1].stsc.entries = 1
+-------------type:'stsz' parent:'stbl' sz: 20 156 188
+-------------sample_size = 417 sample_count = 1
+-------------type:'stco' parent:'stbl' sz: 20 176 188
+-------------AVIndex stream 1, sample 0, offset 39501, dts 0, size 417, distance 0, keyframe 1
+-------------Processing st: 1, edit list 0 - media time: -1, duration: 9746
+-------------Processing st: 1, edit list 1 - media time: 0, duration: 1191
+-------------type:'udta' parent:'moov' sz: 98 1911 2001
+-------------type:'meta' parent:'udta' sz: 90 8 90
+-------------type:'hdlr' parent:'meta' sz: 33 8 78
+-------------ctype=[0][0][0][0]
+-------------stype=mdir
+-------------type:'ilst' parent:'meta' sz: 45 41 78
+-------------type:'[169]too' parent:'ilst' sz: 37 8 37
+--------------avio_read Came1 size=13 
+--------------avio_read Came2 size=13
+--------------avio_read Came2-1 len=13
+--------------avio_read Came3 size1 - size=13 
+-------------on_parse_exit_offset=298751
+-------------avformat_open_input Came6-1-2
+-------------avformat_open_input Came6-2
+-------------avformat_open_input Came7
+-------------avformat_open_input Came8
+-------------avformat_open_input Came9
+------------open_input_file Came7
+------------open_input_file Came8
+------------open_input_file Came9
+-------------setup_find_stream_info_opts Came1
+--------------filter_codec_opts Came1
+--------------filter_codec_opts Came5
+--------------filter_codec_opts Came1
+--------------filter_codec_opts Came5
+-------------setup_find_stream_info_opts Came2
+-------------avformat_find_stream_info Came1
+-------------avformat_find_stream_info Came2
+-------------Before avformat_find_stream_info() pos: 298751 bytes read:34777 seeks:1 nb_streams:2
+-------------avformat_find_stream_info Came3
+-------------avformat_find_stream_info Came4
+-------------avformat_find_stream_info Came4
+-------------nal_unit_type: 7(SPS), nal_ref_idc: 3
+-------------nal_unit_type: 8(PPS), nal_ref_idc: 3
+-------------avformat_find_stream_info Came4
+-------------avformat_find_stream_info Came4
+-------------avformat_find_stream_info Came5
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 0, dts -66667
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=226593 
+----------------avio_read Came2 size=226593
+----------------avio_read Came2-1 len=0
+----------------avio_read Came2-1-1 s->direct=0 s->buffer_size=32768 !s->update_checksum=1 
+----------------avio_read Came2-1-2 size=226593
+-----------------file_read Came1 size=226593 
+-----------------file_read Came1 result=226593 
+----------------avio_read Came2-2 len=226593
+----------------avio_read Came3 size1 - size=226593 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=0 
+-------------ff_packet_list_put Came1 pkt->dts=-1024 
+-------------avformat_find_stream_info Came8
+-------------nal_unit_type: 6(SEI), nal_ref_idc: 0
+-------------nal_unit_type: 5(IDR), nal_ref_idc: 3
+-------------Format yuv420p chosen by get_format().
+-------------Reinit context to 1920x1088, pix_fmt: yuv420p
+--------------av_frame_ref Came1
+---------------frame_copy_props Came1
+---------------frame_copy_props Came2
+---------------frame_copy_props Came3
+---------------frame_copy_props Came4
+---------------frame_copy_props Came5
+---------------frame_copy_props Came6
+--------------av_frame_ref Came2
+--------------av_frame_ref Came3
+--------------av_frame_ref Came4
+--------------av_frame_ref Came5
+--------------av_frame_ref Came6
+-------------no picture 
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 1, dts -33333
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=6048 
+----------------avio_read Came2 size=6048
+----------------avio_read Came2-1 len=0
+----------------avio_read Came2-1-1 s->direct=0 s->buffer_size=32768 !s->update_checksum=1 
+-----------------file_read Came1 size=32768 
+-----------------file_read Came1 result=32768 
+----------------avio_read Came2 size=6048
+----------------avio_read Came2-1 len=6048
+----------------avio_read Came3 size1 - size=6048 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=2048 
+-------------ff_packet_list_put Came1 pkt->dts=-512 
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 2, dts 0
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=374 
+----------------avio_read Came2 size=374
+----------------avio_read Came2-1 len=374
+----------------avio_read Came3 size1 - size=374 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=1024 
+-------------ff_packet_list_put Came1 pkt->dts=0 
+-------------avformat_find_stream_info Came7
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 3, dts 33333
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=470 
+----------------avio_read Came2 size=470
+----------------avio_read Came2-1 len=470
+----------------avio_read Came3 size1 - size=470 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=512 
+-------------ff_packet_list_put Came1 pkt->dts=512 
+-------------avformat_find_stream_info Came7
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 4, dts 66667
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=178 
+----------------avio_read Came2 size=178
+----------------avio_read Came2-1 len=178
+----------------avio_read Came3 size1 - size=178 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=1536 
+-------------ff_packet_list_put Came1 pkt->dts=1024 
+-------------avformat_find_stream_info Came7
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 5, dts 100000
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=560 
+----------------avio_read Came2 size=560
+----------------avio_read Came2-1 len=560
+----------------avio_read Came3 size1 - size=560 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=4096 
+-------------ff_packet_list_put Came1 pkt->dts=1536 
+-------------avformat_find_stream_info Came7
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 6, dts 133333
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=188 
+----------------avio_read Came2 size=188
+----------------avio_read Came2-1 len=188
+----------------avio_read Came3 size1 - size=188 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=3072 
+-------------ff_packet_list_put Came1 pkt->dts=2048 
+-------------avformat_find_stream_info Came7
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 7, dts 166667
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=157 
+----------------avio_read Came2 size=157
+----------------avio_read Came2-1 len=157
+----------------avio_read Came3 size1 - size=157 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=2560 
+-------------ff_packet_list_put Came1 pkt->dts=2560 
+-------------avformat_find_stream_info Came7
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 8, dts 200000
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=137 
+----------------avio_read Came2 size=137
+----------------avio_read Came2-1 len=137
+----------------avio_read Came3 size1 - size=137 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=3584 
+-------------ff_packet_list_put Came1 pkt->dts=3072 
+-------------avformat_find_stream_info Came7
+-------------avformat_find_stream_info Came8
+-------------avformat_find_stream_info Came6
+--------------read_frame_internal Came1
+--------------read_frame_internal Came2
+---------------ff_read_packet Came1
+---------------ff_read_packet Came2
+---------------ff_read_packet Came3
+---------------stream 0, sample 9, dts 233333
+---------------stream 1, sample 0, dts 220998
+----------------avio_read Came1 size=417 
+----------------avio_read Came2 size=417
+----------------avio_read Came2-1 len=417
+----------------avio_read Came3 size1 - size=417 
+---------------ff_read_packet Came4
+---------------ff_read_packet Came5
+---------------ff_read_packet Came6
+---------------ff_read_packet Came7
+---------------ff_read_packet Came8
+---------------ff_read_packet Came9
+----------------force_codec_ids Came1  
+----------------force_codec_ids Came5  
+---------------ff_read_packet Came9-1
+--------------read_frame_internal Came3
+--------------read_frame_internal Came4
+--------------read_frame_internal Came5
+--------------read_frame_internal Came5-2
+--------------read_frame_internal Came6
+--------------read_frame_internal Came7
+--------------read_frame_internal Came8
+--------------read_frame_internal Came10
+-------------ff_packet_list_put Came1 pkt->pts=9746 
+-------------ff_packet_list_put Came1 pkt->dts=9746 
+-------------avformat_find_stream_info Came8
+-------------All info found
+-------------avformat_find_stream_info Came9
+-------------avformat_find_stream_info Came10
+-------------avformat_find_stream_info Came11
+-------------stream 0: start_time: 0 duration: 2
+-------------stream 1: start_time: 0.220998 duration: 0.0261224
+-------------format: start_time: 0 duration: 2 (estimate from stream) bitrate=1195 kb/s
+-------------avformat_find_stream_info Came12
+-------------avformat_find_stream_info Came13
+--------------av_frame_ref Came1
+---------------frame_copy_props Came1
+---------------frame_copy_props Came2
+---------------frame_copy_props Came3
+---------------frame_copy_props Came4
+---------------frame_copy_props Came5
+---------------frame_copy_props Came6
+--------------av_frame_ref Came2
+--------------av_frame_ref Came3
+--------------av_frame_ref Came4
+--------------av_frame_ref Came5
+--------------av_frame_ref Came6
+-------------After avformat_find_stream_info() pos: 235170 bytes read:294138 seeks:2 frames:10
+-------------avformat_find_stream_info Came14
+-------------open_input_file Came10
+-------------open_input_file Came11
+-------------open_input_file Came12
+-------------open_input_file Came13
+--------------filter_codec_opts Came1
+--------------filter_codec_opts Came5
+--------------filter_codec_opts Came1
+--------------filter_codec_opts Came5
+-------------Input #2, mov,mp4,m4a,3gp,3g2,mj2, from 'Output\20210826_161915\movie.mp4':
+-------------  Metadata:
+-------------    major_brand     : -------------isom-------------
+-------------    minor_version   : -------------512-------------
+-------------    compatible_brands: -------------isomiso2avc1mp41-------------
+-------------    encoder         : -------------Lavf58.45.100-------------
+-------------  Duration: -------------00:00:02.00-------------, start: -------------0.000000-------------, bitrate: -------------1195 kb/s-------------
+-------------    Stream #2:0-------------(und)-------------, 9, 1/15360-------------: Video: h264 (High), 1 reference frame (avc1 / 0x31637661), yuv420p(left), 1920x1080 (1920x1088), 0/1, 1185 kb/s-------------, -------------30 fps, -------------30 tbr, -------------15360 tbn, -------------60 tbc------------- (default)-------------
+-------------    Metadata:
+-------------      handler_name    : -------------VideoHandler-------------
+-------------    Stream #2:1-------------(und)-------------, 1, 1/44100-------------: Audio: mp3 (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 127 kb/s------------- (default)-------------
+-------------    Metadata:
+-------------      handler_name    : -------------SoundHandler-------------
+-------------open_input_file Came14
+-------------open_input_file Came15
+-------------open_input_file Came16
+------------Successfully opened the file.
+------------Parsing a group of options: input url Output\20210826_161915\tmp_audio.mp3.
+------------Successfully parsed a group of options.
+------------Opening an input file: Output\20210826_161915\tmp_audio.mp3.
+-------------open_input_file Came1
+-------------open_input_file Came2
+-------------open_input_file Came3
+-------------open_input_file Came4
+-------------open_input_file Came5
+-------------open_input_file Came6
+--------------avformat_open_input Came1
+--------------avformat_open_input Came2
+--------------avformat_open_input Came3
+--------------avformat_open_input Came4
+---------------init_input Came1
+---------------init_input Came2
+----------------av_probe_input_format2 Came1
+----------------av_probe_input_format2 Came1-2
+---------------init_input Came2-2
+----------------io_open_default Came1
+----------------Opening 'Output\20210826_161915\tmp_audio.mp3' for reading
+-----------------ffio_open_whitelist Came1@filename=Output\20210826_161915\tmp_audio.mp3 whitelist=s% blacklist=(null) 
+-----------------Setting default whitelist 'file,crypto,data'
+-----------------ffio_open_whitelist Came2
+------------------ffio_fdopen Came1
+------------------ffio_fdopen Came1-1 buffer_size=32768 
+------------------ffio_fdopen Came1-2 buffer=393407808 
+------------------ffio_fdopen Came2
+------------------ffio_fdopen Came3 (*s)->buf_ptr=393407808 
+------------------ffio_fdopen Came4
+-----------------ffio_open_whitelist Came3
+----------------io_open_default Came2 (*pb)->buf_ptr=393407808 
+----------------io_open_default Came3  
+---------------init_input Came3 s->pb->buf_ptr=393407808 
+----------------av_probe_input_buffer2 Came1
+----------------av_probe_input_buffer2 Came2
+----------------av_probe_input_buffer2 Came3
+-----------------avio_read Came1 size=2048 
+-----------------avio_read Came2 size=2048
+-----------------avio_read Came2-1 len=0
+-----------------avio_read Came2-1-1 s->direct=0 s->buffer_size=32768 !s->update_checksum=1 
+------------------file_read Came1 size=32768 
+------------------file_read Came1 result=32768 
+-----------------avio_read Came2 size=2048
+-----------------avio_read Came2-1 len=2048
+-----------------avio_read Came3 size1 - size=2048 
+-----------------av_probe_input_format2 Came1
+------------------mp3_read_probe Came1
+------------------Probing mp3 score:25 size:2048
+------------------av_probe_input_format2 Came1-2
+------------------avio_read Came1 size=2048 
+------------------avio_read Came2 size=2048
+------------------avio_read Came2-1 len=2048
+------------------avio_read Came3 size1 - size=2048 
+------------------av_probe_input_format2 Came1
+-------------------mp3_read_probe Came1
+-------------------Probing mp3 score:51 size:4096
+-------------------av_probe_input_format2 Came1-1
+------------------Format mp3 probed with size=4096 and score=51
+------------------av_probe_input_buffer2 Came4
+-----------------init_input Came4
+----------------avformat_open_input Came4-1 s->pb->buf_ptr=393440704 
+----------------avformat_open_input Came4-3
+----------------avformat_open_input Came5
+----------------avformat_open_input Came6
+-----------------id3v2_read_internal Came1
+-----------------id3v2_read_internal Came2
+-----------------id3v2_read_internal Came2-1
+-----------------id3v2_read_internal Came2-2
+------------------ffio_ensure_seekback Came1
+------------------ffio_ensure_seekback Came2
+------------------ffio_ensure_seekback Came2-1
+------------------avio_read Came1 size=10 
+------------------avio_read Came2 size=10
+------------------avio_read Came2-1 len=10
+------------------avio_read Came3 size1 - size=10 
+-----------------id3v2_read_internal Came2-3
+-----------------id3v2_read_internal Came2-5
+-----------------id3v2_read_internal Came3
+-----------------id3v2_read_internal Came4
+----------------avformat_open_input Came6-1
+----------------avformat_open_input Came6-1-1
+-----------------mp3_read_header Came1
+-----------------mp3_read_header Came2
+-----------------mp3_read_header Came2-1
+------------------ff_id3v1_read Came1
+-------------------avio_read Came1 size=128 
+-------------------avio_read Came2 size=128
+-------------------avio_read Came2-1 len=0
+-------------------avio_read Came2-1-1 s->direct=0 s->buffer_size=32768 !s->update_checksum=1 
+--------------------file_read Came1 size=32768 
+--------------------file_read Came1 result=128 
+-------------------avio_read Came2 size=128
+-------------------avio_read Came2-1 len=128
+-------------------avio_read Came3 size1 - size=128 
+------------------ff_id3v1_read Came2
+-----------------mp3_read_header Came2-2
+-----------------mp3_read_header Came2-3
+------------------mp3_parse_vbr_tags Came1 
+------------------mp3_parse_vbr_tags Came2 
+-------------------file_read Came1 size=32768 
+-------------------file_read Came1 result=32768 
+------------------mp3_parse_vbr_tags Came3 
+-------------------mp3_parse_info_tag Came1 
+-------------------mp3_parse_info_tag Came2 
+--------------------mp3_parse_vbri_tag Came1 
+--------------------mp3_parse_vbri_tag Came2 
+--------------------mp3_parse_vbri_tag Came3 
+-------------------mp3_read_header Came2-4
+-------------------mp3_read_header Came2-5 ret=0 
+-------------------mp3_read_header Came3
+--------------------ffio_ensure_seekback Came1
+--------------------ffio_ensure_seekback Came2
+--------------------ffio_ensure_seekback Came2-1
+-------------------mp3_read_header Came3-1
+--------------------check Came1
+---------------------avio_read Came1 size=4 
+---------------------avio_read Came2 size=4
+---------------------avio_read Came2-1 len=4
+---------------------avio_read Came3 size1 - size=4 
+--------------------check Came3
+--------------------ffio_ensure_seekback Came1
+--------------------ffio_ensure_seekback Came2
+--------------------ffio_ensure_seekback Came2-1
+-------------------mp3_read_header Came3-2
+--------------------check Came1
+---------------------avio_read Came1 size=4 
+---------------------avio_read Came2 size=4
+---------------------avio_read Came2-1 len=4
+---------------------avio_read Came3 size1 - size=4 
+--------------------check Came3
+-------------------Skipping 0 bytes of junk at 0.
+-------------------mp3_read_header Came4
+-------------------mp3_read_header Came5
+------------------avformat_open_input Came6-1-2
+------------------avformat_open_input Came6-2
+------------------avformat_open_input Came7
+------------------avformat_open_input Came8
+------------------avformat_open_input Came9
+-----------------open_input_file Came7
+-----------------open_input_file Came8
+-----------------open_input_file Came9
+------------------setup_find_stream_info_opts Came1
+-------------------filter_codec_opts Came1
+-------------------filter_codec_opts Came5
+------------------setup_find_stream_info_opts Came2
+------------------avformat_find_stream_info Came1
+------------------avformat_find_stream_info Came2
+------------------Before avformat_find_stream_info() pos: 0 bytes read:65664 seeks:2 nb_streams:1
+------------------avformat_find_stream_info Came3
+------------------avformat_find_stream_info Came4
+------------------avformat_find_stream_info Came4
+------------------avformat_find_stream_info Came5
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561878065151 
+--------------------parse_packet Came8 out_pkt->dts=9223090561878065151 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561878065151 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561878065151 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561878433791 
+--------------------parse_packet Came8 out_pkt->dts=9223090561878433791 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561878433791 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561878433791 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561878065151 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561878065151 
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561878433791 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561878433791 
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561878802431 
+--------------------parse_packet Came8 out_pkt->dts=9223090561878802431 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561878802431 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561878802431 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561879171071 
+--------------------parse_packet Came8 out_pkt->dts=9223090561879171071 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561879171071 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561879171071 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561878802431 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561878802431 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561879171071 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561879171071 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561879539711 
+--------------------parse_packet Came8 out_pkt->dts=9223090561879539711 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561879539711 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561879539711 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561879908351 
+--------------------parse_packet Came8 out_pkt->dts=9223090561879908351 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561879908351 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561879908351 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561880276991 
+--------------------parse_packet Came8 out_pkt->dts=9223090561880276991 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561880276991 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561880276991 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561879539711 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561879539711 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561879908351 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561879908351 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561880276991 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561880276991 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561880645631 
+--------------------parse_packet Came8 out_pkt->dts=9223090561880645631 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561880645631 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561880645631 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561881014271 
+--------------------parse_packet Came8 out_pkt->dts=9223090561881014271 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561881014271 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561881014271 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561880645631 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561880645631 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561881014271 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561881014271 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561881382911 
+--------------------parse_packet Came8 out_pkt->dts=9223090561881382911 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561881382911 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561881382911 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561881751551 
+--------------------parse_packet Came8 out_pkt->dts=9223090561881751551 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561881751551 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561881751551 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561882120191 
+--------------------parse_packet Came8 out_pkt->dts=9223090561882120191 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561882120191 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561882120191 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561881382911 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561881382911 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561881751551 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561881751551 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561882120191 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561882120191 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561882488831 
+--------------------parse_packet Came8 out_pkt->dts=9223090561882488831 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561882488831 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561882488831 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561882857471 
+--------------------parse_packet Came8 out_pkt->dts=9223090561882857471 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561882857471 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561882857471 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561882488831 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561882488831 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561882857471 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561882857471 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561883226111 
+--------------------parse_packet Came8 out_pkt->dts=9223090561883226111 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561883226111 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561883226111 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561883594751 
+--------------------parse_packet Came8 out_pkt->dts=9223090561883594751 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561883594751 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561883594751 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561883963391 
+--------------------parse_packet Came8 out_pkt->dts=9223090561883963391 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561883963391 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561883963391 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561883226111 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561883226111 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561883594751 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561883594751 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561883963391 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561883963391 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561884332031 
+--------------------parse_packet Came8 out_pkt->dts=9223090561884332031 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561884332031 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561884332031 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561884700671 
+--------------------parse_packet Came8 out_pkt->dts=9223090561884700671 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561884700671 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561884700671 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561884332031 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561884332031 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561884700671 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561884700671 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561885069311 
+--------------------parse_packet Came8 out_pkt->dts=9223090561885069311 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561885069311 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561885069311 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561885437951 
+--------------------parse_packet Came8 out_pkt->dts=9223090561885437951 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561885437951 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561885437951 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561885806591 
+--------------------parse_packet Came8 out_pkt->dts=9223090561885806591 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561885806591 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561885806591 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561885069311 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561885069311 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561885437951 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561885437951 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561885806591 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561885806591 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561886175231 
+--------------------parse_packet Came8 out_pkt->dts=9223090561886175231 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561886175231 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561886175231 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561886543871 
+--------------------parse_packet Came8 out_pkt->dts=9223090561886543871 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561886543871 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561886543871 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561886175231 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561886175231 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561886543871 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561886543871 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561886912511 
+--------------------parse_packet Came8 out_pkt->dts=9223090561886912511 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561886912511 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561886912511 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561887281151 
+--------------------parse_packet Came8 out_pkt->dts=9223090561887281151 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561887281151 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561887281151 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561886912511 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561886912511 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561887281151 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561887281151 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561887649791 
+--------------------parse_packet Came8 out_pkt->dts=9223090561887649791 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561887649791 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561887649791 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561888018431 
+--------------------parse_packet Came8 out_pkt->dts=9223090561888018431 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561888018431 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561888018431 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561888387071 
+--------------------parse_packet Came8 out_pkt->dts=9223090561888387071 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561888387071 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561888387071 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561887649791 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561887649791 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561888018431 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561888018431 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561888387071 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561888387071 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561888755711 
+--------------------parse_packet Came8 out_pkt->dts=9223090561888755711 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561888755711 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561888755711 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561889124351 
+--------------------parse_packet Came8 out_pkt->dts=9223090561889124351 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561889124351 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561889124351 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561888755711 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561888755711 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561889124351 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561889124351 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561889492991 
+--------------------parse_packet Came8 out_pkt->dts=9223090561889492991 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561889492991 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561889492991 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561889861631 
+--------------------parse_packet Came8 out_pkt->dts=9223090561889861631 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561889861631 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561889861631 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561890230271 
+--------------------parse_packet Came8 out_pkt->dts=9223090561890230271 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561890230271 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561890230271 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561889492991 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561889492991 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561889861631 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561889861631 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561890230271 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561890230271 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561890598911 
+--------------------parse_packet Came8 out_pkt->dts=9223090561890598911 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561890598911 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561890598911 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561890967551 
+--------------------parse_packet Came8 out_pkt->dts=9223090561890967551 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561890967551 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561890967551 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561890598911 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561890598911 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561890967551 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561890967551 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561891336191 
+--------------------parse_packet Came8 out_pkt->dts=9223090561891336191 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561891336191 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561891336191 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561891704831 
+--------------------parse_packet Came8 out_pkt->dts=9223090561891704831 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561891704831 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561891704831 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561892073471 
+--------------------parse_packet Came8 out_pkt->dts=9223090561892073471 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561892073471 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561892073471 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561891336191 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561891336191 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561891704831 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561891704831 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561892073471 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561892073471 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561892442111 
+--------------------parse_packet Came8 out_pkt->dts=9223090561892442111 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561892442111 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561892442111 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561892810751 
+--------------------parse_packet Came8 out_pkt->dts=9223090561892810751 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561892810751 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561892810751 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561892442111 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561892442111 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561892810751 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561892810751 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561893179391 
+--------------------parse_packet Came8 out_pkt->dts=9223090561893179391 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561893179391 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561893179391 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561893548031 
+--------------------parse_packet Came8 out_pkt->dts=9223090561893548031 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561893548031 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561893548031 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561893916671 
+--------------------parse_packet Came8 out_pkt->dts=9223090561893916671 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561893916671 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561893916671 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561893179391 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561893179391 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561893548031 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561893548031 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561893916671 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561893916671 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561894285311 
+--------------------parse_packet Came8 out_pkt->dts=9223090561894285311 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561894285311 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561894285311 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561894653951 
+--------------------parse_packet Came8 out_pkt->dts=9223090561894653951 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561894653951 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561894653951 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561894285311 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561894285311 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561894653951 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561894653951 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561895022591 
+--------------------parse_packet Came8 out_pkt->dts=9223090561895022591 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561895022591 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561895022591 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561895391231 
+--------------------parse_packet Came8 out_pkt->dts=9223090561895391231 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561895391231 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561895391231 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561895759871 
+--------------------parse_packet Came8 out_pkt->dts=9223090561895759871 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561895759871 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561895759871 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561895022591 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561895022591 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561895391231 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561895391231 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561895759871 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561895759871 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------avformat_find_stream_info Came6
+-------------------read_frame_internal Came1
+-------------------read_frame_internal Came2
+--------------------ff_read_packet Came1
+--------------------ff_read_packet Came2
+--------------------ff_read_packet Came3
+---------------------mp3_read_packet Came1
+----------------------avio_read Came1 size=1024 
+----------------------avio_read Came2 size=1024
+----------------------avio_read Came2-1 len=1024
+----------------------avio_read Came3 size1 - size=1024 
+---------------------mp3_read_packet Came5
+--------------------ff_read_packet Came4
+--------------------ff_read_packet Came5
+--------------------ff_read_packet Came6
+--------------------ff_read_packet Came7
+--------------------ff_read_packet Came8
+--------------------ff_read_packet Came9
+---------------------force_codec_ids Came1  
+---------------------force_codec_ids Came5  
+--------------------ff_read_packet Came9-1
+-------------------read_frame_internal Came3
+-------------------read_frame_internal Came4
+-------------------read_frame_internal Came5
+-------------------read_frame_internal Came5-4
+--------------------parse_packet Came1 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561896128511 
+--------------------parse_packet Came8 out_pkt->dts=9223090561896128511 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561896128511 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561896128511 
+--------------------parse_packet Came8 st_index=0 out_pkt->pts=9223090561896497151 
+--------------------parse_packet Came8 out_pkt->dts=9223090561896497151 
+--------------------ff_packet_list_put Came1 pkt->pts=9223090561896497151 
+--------------------ff_packet_list_put Came1 pkt->dts=9223090561896497151 
+--------------------parse_packet Came10 
+-------------------read_frame_internal Came6
+--------------------ff_packet_list_get Came1
+--------------------ff_packet_list_get Came2
+-------------------read_frame_internal Came7
+-------------------read_frame_internal Came8
+-------------------read_frame_internal Came10
+------------------ff_packet_list_put Came1 pkt->pts=9223090561896128511 
+------------------ff_packet_list_put Came1 pkt->dts=9223090561896128511 
+------------------avformat_find_stream_info Came7
+------------------avformat_find_stream_info Came8
+------------------All info found
+------------------avformat_find_stream_info Came9
+------------------avformat_find_stream_info Came10
+------------------avformat_find_stream_info Came11
+------------------Estimating duration from bitrate, this may be inaccurate
+------------------stream 0: start_time: 0 duration: 2.97037
+------------------format: start_time: 0 duration: 2.97037 (estimate from bit rate) bitrate=128 kb/s
+------------------avformat_find_stream_info Came12
+------------------avformat_find_stream_info Came13
+------------------After avformat_find_stream_info() pos: 21504 bytes read:65664 seeks:2 frames:50
+------------------avformat_find_stream_info Came14
+------------------open_input_file Came10
+------------------open_input_file Came11
+------------------open_input_file Came12
+------------------open_input_file Came13
+-------------------filter_codec_opts Came1
+-------------------filter_codec_opts Came5
+------------------Input #3, mp3, from 'Output\20210826_161915\tmp_audio.mp3':
+------------------  Duration: ---------
